@@ -571,7 +571,7 @@ contains
     implicit none
 
     character(4), intent(out) :: isocname
-    character(5), intent(out) :: specname
+    character(16), intent(out) :: specname
     character(6), intent(out) :: dustname
     isocname = isoc_type
     specname = spec_type
